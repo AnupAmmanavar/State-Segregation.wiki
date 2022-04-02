@@ -1,3 +1,3 @@
 * [PR Structuring](https://github.com/AnupAmmanavar/State-Segregation/wiki/PR-Structure)
-   * UML Diagrams
+   * [UML Diagrams](https://github.com/AnupAmmanavar/State-Segregation/wiki/PR-Structure#creating-the-ribs-structure)
    * Shared RIB
