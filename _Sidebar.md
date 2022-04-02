@@ -1,1 +1,3 @@
-This is a custom side bar
+* PR Structuring
+   * UML Diagrams
+   * Shared RIB
